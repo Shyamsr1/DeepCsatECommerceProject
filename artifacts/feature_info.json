@@ -1,0 +1,66 @@
+{
+  "text_col": "Customer Remarks",
+  "categorical_cols": [
+    "channel_name",
+    "category",
+    "Sub-category",
+    "Customer_City",
+    "Product_category",
+    "Agent_name",
+    "Supervisor",
+    "Manager",
+    "Tenure Bucket",
+    "Agent Shift"
+  ],
+  "numeric_cols": [
+    "Item_price",
+    "connected_handling_time",
+    "order_date_time__year",
+    "order_date_time__month",
+    "order_date_time__day",
+    "order_date_time__dow",
+    "order_date_time__hour",
+    "Issue_reported at__year",
+    "Issue_reported at__month",
+    "Issue_reported at__day",
+    "Issue_reported at__dow",
+    "Issue_reported at__hour",
+    "issue_responded__year",
+    "issue_responded__month",
+    "issue_responded__day",
+    "issue_responded__dow",
+    "issue_responded__hour",
+    "Survey_response_Date__year",
+    "Survey_response_Date__month",
+    "Survey_response_Date__day",
+    "Survey_response_Date__dow",
+    "Survey_response_Date__hour",
+    "delta_issue_response_min",
+    "delta_survey_after_response_min",
+    "delta_issue_after_order_min"
+  ],
+  "target_col": "CSAT Score",
+  "classes": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "label_mapping": {
+    "raw_csat_to_model_index": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4
+    },
+    "model_index_to_csat": {
+      "0": 1,
+      "1": 2,
+      "2": 3,
+      "3": 4,
+      "4": 5
+    }
+  }
+}

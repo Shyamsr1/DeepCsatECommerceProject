@@ -1,0 +1,51 @@
+{
+  "data_path": "C:\\Users\\Shyam\\Documents\\Labmentix\\Project8\\DeepCsatECommerceProject\\data\\eCommerce_Customer_support_data.csv",
+  "artifacts_dir": "C:\\Users\\Shyam\\Documents\\Labmentix\\Project8\\DeepCsatECommerceProject\\artifacts",
+  "eda_dir": "C:\\Users\\Shyam\\Documents\\Labmentix\\Project8\\DeepCsatECommerceProject\\outputs\\eda",
+  "eda_charts_dir": "C:\\Users\\Shyam\\Documents\\Labmentix\\Project8\\DeepCsatECommerceProject\\outputs\\eda\\charts",
+  "target_col": "CSAT Score",
+  "text_col": "Customer Remarks",
+  "datetime_cols": [
+    "order_date_time",
+    "Issue_reported at",
+    "issue_responded",
+    "Survey_response_Date"
+  ],
+  "numeric_cols": [
+    "Item_price",
+    "connected_handling_time"
+  ],
+  "categorical_cols": [
+    "channel_name",
+    "category",
+    "Sub-category",
+    "Customer_City",
+    "Product_category",
+    "Agent_name",
+    "Supervisor",
+    "Manager",
+    "Tenure Bucket",
+    "Agent Shift"
+  ],
+  "seed": 42,
+  "test_size": 0.15,
+  "val_size": 0.15,
+  "batch_size": 512,
+  "epochs": 10,
+  "learning_rate": 0.001,
+  "max_tokens": 40000,
+  "text_seq_len": 120,
+  "cat_max_tokens": 50000,
+  "text_embed_dim": 64,
+  "cat_embed_dim": 16,
+  "hidden_units": [
+    256,
+    128,
+    64
+  ],
+  "dropout": 0.25,
+  "num_parallel_calls": 4,
+  "alpha": 0.05,
+  "model_filename": "model_saved.keras",
+  "best_model_filename": "best_model.keras"
+}
